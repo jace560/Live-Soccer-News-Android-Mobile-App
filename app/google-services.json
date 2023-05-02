@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "643305876038",
+    "project_id": "upei-stock-market",
+    "storage_bucket": "upei-stock-market.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:643305876038:android:6cceeebd75192d205cf847",
+        "android_client_info": {
+          "package_name": "com.upei.stockmarket"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "643305876038-ec8s9kqlb3s9221ee11f5kvodhd4c26g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFjOKx_DjJZqME7pT4SISN0UnchdQuTpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "643305876038-ec8s9kqlb3s9221ee11f5kvodhd4c26g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

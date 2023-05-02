@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">البورصة</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="login_hint">برجاء إدخال إسم المستخدم و كلمة المرور الخاصة بك لتسجيل الدخول</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="password">كلمة المرور</string>
+    <string name="search">البحث</string>
+    <string name="favorites">المفضلة</string>
+    <string name="wealth">الثروة</string>
+    <string name="symbol">الرمز</string>
+    <string name="type">النوع</string>
+    <string name="region">المنطقة</string>
+    <string name="currency">العملة</string>
+    <string name="find_company">البحث عن الشركة</string>
+    <string name="find_hint">الرمز أو اسم الشركة</string>
+    <string name="no_result">لم يتم العثور على نتائج مطابقة</string>
+    <string name="open">الفنح</string>
+    <string name="high">الأعلى</string>
+    <string name="low">الأقل</string>
+    <string name="price">السعر</string>
+    <string name="volume">الحجم</string>
+    <string name="last_day">اليوم الأخير</string>
+    <string name="previous_close">الإغلاق الأخير</string>
+    <string name="change">التغيير</string>
+    <string name="change_percent">نسبة التغيير</string>
+    <string name="username_empty">لا يمكن ترك اسم المستخدم فارغاً</string>
+    <string name="password_empty">لا يمكن ترك كلمة المرور فارغة</string>
+    <string name="user_not_found">هذا المستخدم غير موجود</string>
+    <string name="incorrect_password">كلمة المرور غير مطابقة ، برجاء إعادة المحاولة</string>
+    <string name="invalid_email">هذا الإيميل غير سليم</string>
+    <string name="no_data">لا يوجد بيانات الآن ، برجاء الأتصال بالأدمن</string>
+    <string name="welcome">مرحباً</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="no_favorites">ليس لديك أي قائمة مفضلات</string>
+    <string name="no_wealth">لم تقم بشراء أي أوراق مالية</string>
+    <string name="enter_quantity">أدخل الكمية</string>
+    <string name="buy">أشتري</string>
+    <string name="buying_notification">لقد تمت عملية الشراء بنجاح</string>
+    <string name="current_stock_quantity">لديك %1$d أسهم</string>
+    <string name="quantity">الكمية</string>
+    <string name="amount">القيمة</string>
+    <string name="net_wealth_header">ثروتك الصافية هي:</string>
+    <string name="delete_stock_alert">أتريد الأستمرار في إزالة هذه الأسهم؟</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+</resources>
